@@ -72,3 +72,4 @@ pre{background:var(--band);padding:16px;border-radius:8px;font:15px/1.6 "Source 
 .foot a{color:#fff}
 @media(max-width:600px){table{font-size:15px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:block;border:0;padding:2px 0;width:auto!important}}
 .person p{overflow-wrap:anywhere}
+.role{color:var(--accent);font-weight:700;font-size:15px}
